@@ -26,6 +26,7 @@
 | name         | String                  |   yes    |          |
 | user         | ref: User               |          |          |
 | is_template  | Boolean                 |          |  false   |
+| description  | String                  |          |          |
 | rounds       | Num                     |          |  3       |
 | exercises    | [ref: Exercise ]        |   yes    |          |
 | created_at   | Date                    |          | date.now |
