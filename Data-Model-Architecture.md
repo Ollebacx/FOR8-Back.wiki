@@ -4,19 +4,19 @@
 
 | KEY         | TYPE     | REQUIRED |            
 | ----------- | -------- | ---------|
-| name        | String   | yes    |
-| password    | String   | yes |
-| email       | String   | yes |
-| created_at  | Date     ||
+| name        | String   | yes      |
+| password    | String   | yes      |
+| email       | String   | yes      |
+| created_at  | Date     |          |
 
 ## Exercises
 
-| KEY           | TYPE     | REQUIRED |  INFO    |
-| ------------- | -------- | -------- | ---------|
-| name          | String   |  yes     |          |
-| description   | String   |  yes     |          |
+| KEY           | TYPE     | REQUIRED |  INFO                                          |
+| ------------- | -------- | -------- | -----------------------------------------------|
+| name          | String   |  yes     |                                                |
+| description   | String   |  yes     |                                                |
 | category      | String   |          | Enum [Shoulders, Legs, Arms, Back, Chest, Abs] |
-| photo_url      | String  |  yes     |          |
+| photo_url     | String  |  yes     |                                                |
   
 
 ## Workouts
@@ -29,6 +29,7 @@
 | description  | String                  |          |          |
 | rounds       | Num                     |          |  3       |
 | exercises    | [ref: Exercise ]        |   yes    |          |
+| photo_url    | String                  |          |          |
 | created_at   | Date                    |          | date.now |
 
 ## WorkoutsLog
