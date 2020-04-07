@@ -2,42 +2,42 @@
 
 ## Users                    
 
-| KEY         | TYPE     |             
-| ----------- | -------- |            
-| username    | String   | 
-| password    | String   | 
-| email       | String   | 
-| created_at  | Date     |
+| KEY         | TYPE     | REQUIRED |            
+| ----------- | -------- | ---------|
+| name        | String   | yes    |
+| password    | String   | yes |
+| email       | String   | yes |
+| created_at  | Date     ||
 
 ## Exercises
 
-| KEY           | TYPE     | INFO    |
-| ------------- | -------- | --------|
-| name          | String   |                                                |
-| description   | String   |  |
-| category      | String   | Enum [Shoulders, Legs, Arms, Back, Chest, Abs] |
-| photo_url      | String  | |
-
+| KEY           | TYPE     | REQUIRED |  INFO    |
+| ------------- | -------- | -------- | ---------|
+| name          | String   |  yes     |          |
+| description   | String   |  yes     |          |
+| category      | String   |          | Enum [Shoulders, Legs, Arms, Back, Chest, Abs] |
+| photo_url      | String  |  yes     |          |
+  
 
 ## Workouts
 
-| KEY          | TYPE                    | 
-| ------------ | ----------------------- | 
-| name         | String                  | 
-| user         | ref: User               | 
-| is_template  | Boolean                 |
-| rounds       | Num                     |  
-| exercises    | [ref: Exercise ]        |
-| created_at   | Date                    |  
+| KEY          | TYPE                    | REQUIRED | DEFAULT  |
+| ------------ | ----------------------- | -------- | -------- |
+| name         | String                  |   yes    |          |
+| user         | ref: User               |          |          |
+| is_template  | Boolean                 |          |  false   |
+| rounds       | Num                     |          |  3       |
+| exercises    | [ref: Exercise ]        |   yes    |          |
+| created_at   | Date                    |          | date.now |
 
 ## WorkoutsLog
 
-| KEY          | TYPE                    | 
-| ------------ | ----------------------- | 
-| user         | ref: User               |
-| workout      | ref: Workout            | 
-| rounds       | Num                     |  
-| created_at   | Date                    | 
-| name         | String                  | 
-| exercises    | [ref: Exercise ]        | 
+| KEY          | TYPE                    | REQUIRED |
+| ------------ | ----------------------- | -------- |
+| user         | ref: User               | yes      |
+| workout      | ref: Workout            | yes      |
+| rounds       | Num                     | yes      |  
+| created_at   | Date                    | yes      | 
+| name         | String                  | yes      | 
+| exercises    | [ref: Exercise ]        | yes      | 
 
