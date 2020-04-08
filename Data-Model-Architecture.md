@@ -2,12 +2,13 @@
 
 ## Users                    
 
-| KEY         | TYPE     | REQUIRED |            
-| ----------- | -------- | ---------|
-| name        | String   | yes      |
-| password    | String   | yes      |
-| email       | String   | yes      |
-| created_at  | Date     |          |
+| KEY         | TYPE         | REQUIRED |            
+| ----------- | ------------ | ---------|
+| name        | String       | yes      |
+| password    | String       | yes      |
+| email       | String       | yes      |
+| created_at  | Date         |          |
+| workoutTodo | ref: Workout |          |
 
 ## Exercises
 
@@ -16,7 +17,7 @@
 | name          | String   |  yes     |                                                |
 | description   | String   |  yes     |                                                |
 | category      | String   |          | Enum [Shoulders, Legs, Arms, Back, Chest, Abs] |
-| photo_url     | String  |  yes     |                                                |
+| photo_url     | String   |  yes     |                                                |
   
 
 ## Workouts
