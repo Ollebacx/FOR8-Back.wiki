@@ -35,6 +35,6 @@ POST   | `me/workouts`          | Create new workout        |             |     
 
 METHOD | URL                              | What does it do            | PARAMS      | RETURNS            |
 -------|--------------------------------- | -------------------------- | ----------- | ------------------ |
-GET    | `me/workoutsLogs`                | Get All User Workout Logss |             | `[ workoutsLogs ]` |
-GET    | `me/workoutsLogs/:workoutLogId`  | Get One WorkouLogt         |             | `{ workoutLog }`   |                  
-POST   | `me/workoutsLogs`                | Create new workoutLog      |             |                    |
+GET    | `me/workoutsLog`                | Get All User Workouts Logs |             | `[ workoutsLogs ]` |
+GET    | `me/workoutsLog/:workoutLogId`  | Get One Workout Log        |             | `{ workoutLog }`   |                  
+POST   | `me/workoutsLog`                | Create new Workout Log     |             |                    |
